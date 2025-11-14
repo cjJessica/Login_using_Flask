@@ -1,3 +1,7 @@
+# Charli Pape
+# CIS256 Fall 2025
+# Programming 5
+
 from flask import Flask, render_template_string, request
 from flask_bcrypt import Bcrypt
 import re
