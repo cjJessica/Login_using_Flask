@@ -47,7 +47,6 @@ def login():
     password = request.form['password']
 
     #Checks if the username has any special characters using re library's search function
-    #I allowed _ because the test username you wanted us to use had an underscore
     special_char_check = r'[^A-Za-z0-9_]'
     if re.search(special_char_check, username):
         print("alert")
